@@ -1,0 +1,6 @@
+{
+  "name": "Gestor de Tareas y Calendario",
+  "description": "Gestor eficiente de tareas diarias con diseño minimalista, modo oscuro, organización por categorías, funcionamiento offline, recordatorios con notificaciones y sincronización con Google Calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
